@@ -1,0 +1,22 @@
+# Ignore system and temporary files
+.DS_Store
+Thumbs.db
+
+# Ignore local environment files
+.env
+*.log
+
+# Ignore VS Code settings and workspace files
+.vscode/
+*.code-workspace
+
+# Ignore editor/OS backups
+*~
+*.swp
+
+# Ignore Git metadata (handled automatically but listed for clarity)
+.git/
+
+# Optional: ignore generated output or archives
+*.zip
+*.tar.gz
