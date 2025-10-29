@@ -3,7 +3,7 @@
 ## Starting Fresh
 
 Before beginning this challenge, ensure you’re starting from a clean working directory.  
-If you’ve already run through this exercise once, remove any previous Git history and the extra file so you can start cleanly:
+If you just cloned this repo or you’ve already run through this exercise once (i.e., you have a .git directory), remove any previous Git history and the extra file so you can start cleanly:
 
 ```bash
 rm -rf .git
